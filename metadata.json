@@ -1,0 +1,7 @@
+{
+  "name": "E-Undangan Betawi Modern",
+  "description": "Digital wedding invitation with a modern Betawi aesthetic, featuring dark green and gold themes, countdown, RSVP, and an admin management panel.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
