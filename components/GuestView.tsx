@@ -4,7 +4,7 @@ import { WeddingConfig, RSVP } from '../types';
 import GigiBalang from './GigiBalang';
 import Countdown from './Countdown';
 import RSVPForm from './RSVPForm';
-import { Calendar, MapPin, Clock, Music, Volume2, VolumeX, Heart } from 'lucide-react';
+import { Calendar, MapPin, Clock, Music, Volume2, VolumeX, Heart, Lock } from 'lucide-react';
 
 interface GuestViewProps {
   config: WeddingConfig;
@@ -207,6 +207,16 @@ const GuestView: React.FC<GuestViewProps> = ({ config, rsvps, onAddRSVP }) => {
            <p className="font-title text-2xl mb-2">{config.groomName} & {config.brideName}</p>
            <p className="text-sm opacity-70">Terima kasih atas doa & restu Anda</p>
            <div className="mt-8 text-[10px] opacity-40 uppercase tracking-widest">Digital Wedding Invitation © 2024</div>
+           
+           {/* Admin Login Link */}
+           <div className="mt-6">
+             <a 
+               href="#admin" 
+               className="inline-flex items-center gap-1 text-[10px] text-betawi-gold/20 hover:text-betawi-gold/60 transition-colors uppercase tracking-[0.2em]"
+             >
+               <Lock size={10} /> Admin Login
+             </a>
+           </div>
         </footer>
       </div>
     </div>
